@@ -170,8 +170,7 @@ fast or consistent totem re-equipment intervals.
 ### AutoTotem Type D
 
 - **Trigger:** Identical packet timing sequences related to re-toteming.
-- **Mechanism:** Analyzes the intervals between player packets. A pattern of perfectly replicated packet timings is
-  highly suspicious.
+- **Mechanism:** Monitors if a few specific packets are being sent in an order, with perfect delays in between, purely focussed on re-equipping a new totem.
 - **False Positives:** **Extremely Low.** This pattern does not occur naturally.
 
 ### AutoTotem Type E
