@@ -136,7 +136,7 @@ behavior.
 
 - **Trigger:** Duplicate slot change packets that cannot occur in vanilla gameplay.
 - **Mechanism:** Poorly coded hacked clients sometimes resend the exact same slot update multiple times.
-- **False Positives:** **None.** Such behavior doesn’t appear in legitimate clients.
+- **False Positives:** **Slight.** For some reason, some players do trigger this alert, but only once. Put the max VL on 3 for example.
 
 ---
 
